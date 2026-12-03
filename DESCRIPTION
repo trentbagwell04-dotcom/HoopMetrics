@@ -1,0 +1,18 @@
+Package: HoopMetrics
+Title: Basketball Performance and Statistical Analysis
+Version: 0.1.0
+Authors@R: person("Trent", "Bagwell",
+    email = "trentbagwell04@gmail.com",
+    role = c("aut", "cre"))
+Description: Provides tools for analyzing NBA team performance,
+    shooting efficiency, three-point tendencies, and changes
+    in basketball over time. Helps users understand how the
+    game has evolved through statistical analysis and
+    data visualization.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    ggplot2,
+    rlang
